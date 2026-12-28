@@ -1,0 +1,23 @@
+# Maven generated files
+**/target/
+
+# Eclipse settings
+**/.settings/
+**/.classpath
+**/.project
+
+# IDE files
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Local secrets
+.env
+.env.*
+application-local.properties
+application-dev.properties
+
+
+
